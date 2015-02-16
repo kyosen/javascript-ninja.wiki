@@ -8,7 +8,7 @@
 
 * 原書: http://www.manning.com/resig/
 
-### 議事録
+### 勉強会メモ
 
 * [[第1章 忍者入門|chapter-1]]
 * [[第2章 テストとデバッグの装備|chapter-2]]
